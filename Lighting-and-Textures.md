@@ -1,0 +1,8 @@
+This week I used the theme wad that I found in class in order to texture my map. I also did the lighting. I waited until after my grey box to light and texture my map, the reason being that I think that gameplay should be at the forefront of the design of the map and that visual can come later. I didn't end up using any techniques from the videos this week but I play to for my next iteration.
+One problem that I ended up having was that because some of my rooms were big that the lighting was a little hard to get right if the lighting was too intense then the room would feel artificial and if the lights were too dim then the room would just be dark.
+
+![image](https://github.com/Wolkte/SinglePlayerQuake/assets/88596581/0d4720de-8529-4e90-8dcb-7db7ef344e58)
+In the first dining room, I was going for a very fancy aristocratic feeling. For this purpose, I felt that marble tiles were the best for this. Another thing I wanted to use was the painting. I saw the painting textures in the wad pack online and knew that I needed to use them in my map.
+
+![image](https://github.com/Wolkte/SinglePlayerQuake/assets/88596581/7ea18808-d91e-4d58-8798-9020902f22d4)
+In the dungeon room, I wanted it to feel very old and dirty. I think that the texture I used works perfectly for this purpose, along the same lines were the bars to the cells. I originally couldn't find any textures that worked for what I wanted to do, then I just started to put random textures on them until I found one specific wood texture that I feel when put on the bars looks like rusted metal.
